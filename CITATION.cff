@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Air-Writing Letter Recognition from Gyroscope Signals with k-NN and SVM"
+abstract: "k-nearest neighbours and a support vector machine recognise the letters O, L and V written in the air from gyroscope signals."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/air-writing-letters-knn-svm"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - machine-learning
+  - classification
+  - svm
+  - sensor-data

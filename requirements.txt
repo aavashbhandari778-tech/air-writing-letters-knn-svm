@@ -1,0 +1,6 @@
+# Python 3.13; versions used for the check of 11 Dec 2026.
+# The notebook itself was last run in Google Colab, whose package versions were not recorded.
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
